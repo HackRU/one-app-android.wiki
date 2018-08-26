@@ -6,5 +6,5 @@ MVVM is an software development architecture. What that means, is that MVVM is a
 
 # Documentation
 The list that follows is the documentation of the currently-implemented parts of one-app-android. For now, it is incomplete because there are more features to implement.
-* [Announcements]()
-* [Events]()
+* [Announcements](https://github.com/HackRU/one-app-android/wiki/Announcements)
+* [Events](https://github.com/HackRU/one-app-android/wiki/Events)
